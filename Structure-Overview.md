@@ -260,7 +260,7 @@ For PF1E, the default tiles are
 	- Forest, color #0A1, 50% vision cost, 50% movement cost
 	- Desert, color #E5E500, 0% vision cost, 50% movement cost
 	- Mountains, color #777, 100% vision cost, 100% movement cost
-	- Water, color #3D97FF, 0% vision cost, 0% movement cost
+	- Water, color #3D97FF, 0% vision cost, 100% movement cost
 - indoors
 	- Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
@@ -268,6 +268,7 @@ For PF1E, the default tiles are
 lists all top-level zones for a universe, excluding the lobby.
 - if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
 - clicking on a zone lets you [edit it](#editor-zone).
+button to Add Zone
 
 ## Tab: Items
 shows you a table of all items in the game, populated from the default for your ruleset and any items you have created.
@@ -288,7 +289,9 @@ the table contains:
 - summary (item type, properties, etc)
 
 ## Tab: Connect to the Multiverse
-Explain that this allows characters to move freely between universes with the same ruleset. You have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). Listing a specific universe requires you to work with the creators of that universe (they must list you, too).
+Explain that this allows characters to move freely between universes with the same ruleset. If no other universes with this ruleset exist, say that you're alone in the multiverse.
+
+There's an option for "any universe with this ruleset" or the ability to list specific universes. Listing a specific universe requires you to work with the creators of that universe (they must list you, too).
 
 # Controls
 
