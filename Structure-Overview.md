@@ -225,6 +225,18 @@ You can edit each class:
 	- An entry for each playable race. Default is the race's start zone, can be overridden
 - Add starting equipment, note it is in addition to racial starting equipment, lets you select items 
 - Add starting money, note it is in addition to racial starting money
+- for PF1E:
+	- primary ability score
+	- magic tradition
+		- `none`
+		- `arcane`
+		- `divine`
+		- `occult`
+		- `primal`
+	- spellcasting style
+		- `none`
+		- `prepared`
+		- `spontaneous`
 
 ## Tab: Tilesets
 Lets you add or edit tiles
