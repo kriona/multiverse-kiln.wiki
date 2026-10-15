@@ -99,7 +99,7 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- `open for beta testers`
 	- `let there be light` (aka ready for people to join)
 	- `end times` (retired, nobody can play)
-- a dropdown for rule set - no default, the only option for now is Pathfinder 1E
+- a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
 - a dropdown for "passage of time"
 	- `flows normally` (based on character actions)
 	- `always dawn`
@@ -107,7 +107,7 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- `always dusk`
 	- `always midnight`
 - Tabs:
-	- Rule Set
+	- Ruleset
 	- Lobby
 	- Characters
 	- Tile Sets
@@ -115,8 +115,8 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- Items
 	- Connect to the Multiverse
 
-## Tab: Rule Set
-What shows up here depends on what rule set is chosen.
+## Tab: Ruleset
+What shows up here depends on what ruleset is chosen.
 
 ### PF1E
 - dropdown for "rolling for stats"
