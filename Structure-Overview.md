@@ -212,8 +212,8 @@ Let's you edit details about the zone
 
 ## "Items" tab
 
-## "Connect to the Multiverse" tab. explain that this allows characters to move freely between universes with the same ruleset. you have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). listing a specific universe requires you to work with the creators of that universe (they must list you, too).
-
+## "Connect to the Multiverse" tab
+Explain that this allows characters to move freely between universes with the same ruleset. You have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). Listing a specific universe requires you to work with the creators of that universe (they must list you, too).
 
 # Controls
 
