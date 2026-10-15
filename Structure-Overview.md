@@ -150,7 +150,8 @@ What shows up here depends on what ruleset is chosen.
 			- `west`
 			- `northwest`
 			- `center`
-- a button for "Edit Map" which takes you to the zone editor for the lobby
+			- `horizon` (the center is night)
+- a button for "Edit Map" which takes you to the [zone editor](#editor-zone) for the lobby
 
 ## Tab: Characters
 - Group size, minimum 1 (single player only) maximum 6 (infrastructure / server max), default server max
@@ -245,11 +246,7 @@ shows you a table of all tiles in the game, populated from the default for your 
 
 It needs a filter control that includes:
 - name search
-- "is custom" toggle
-- "is edited from default" toggle
-- toggles for each property
-	- for example, a toggle for `weapons`, and then a toggle for `longswords`
-	- note that these toggles will be based on the ruleset
+- "is passable" toggle
 - pagination (500 by default)
 
 the table contains:
