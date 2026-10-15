@@ -71,97 +71,137 @@ This is a modal dialog on the home page that asks for some basic info before cre
 Creating a universe
 - creates a default zone and sets it as the starting zone for all races
 
-Edit universe. This lets you change anything about a universe. It will be a whole suite of tools unrelated to playing the game.
+# Edit universe
+This lets you change anything about a universe. It will be a whole suite of tools unrelated to playing the game.
 - name
 - logo
 - banner image
 - 1-sentence description
 - long description
 - dropdown for "Stage"
-- - in the beginning (aka still being created)
-- - open for beta testers
-- - let there be light (aka ready for people to join)
-- - end times (retired, nobody can play)
-- a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
-- a dropdown for "passage of time"
-- - flows normally (based on character actions)
-- - always dawn
-- - always noon
-- - always dusk
-- - always midnight
+	- in the beginning (aka still being created)
+	- open for beta testers
+	- let there be light (aka ready for people to join)
+	- end times (retired, nobody can play)
+	a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
+	a dropdown for "passage of time"
+	- flows normally (based on character actions)
+	- always dawn
+	- always noon
+	- always dusk
+	- always midnight
 - Tabs:
-- - Ruleset
-- - Lobby
-- - Characters
-- - Tilesets
-- - Zones
-- - Items
-- - Connect to the Multiverse
+	- Ruleset
+	- Lobby
+	- Characters
+	- Tilesets
+	- Zones
+	- Items
+	- Connect to the Multiverse
 
-Edit universe -> "Ruleset" tab. What shows up here depends on what ruleset is chosen. For PF1E:
+## "Ruleset" tab
+What shows up here depends on what ruleset is chosen.
+
+For PF1E:
 - dropdown for "rolling for stats"
-- - 3d6
-- - 3d6 reroll 1s
-- - 4d6 drop lowest
-- - 4d6 reroll 1s drop lowest
-- - point buy
+	- 3d6
+	- 3d6 reroll 1s
+	- 4d6 drop lowest
+	- 4d6 reroll 1s drop lowest
+	- point buy
 - do characters get tired and require sleep?
 - does gold count towards weight?
 - track ammo?
 
-Edit universe -> "Lobby" tab. 
+## "Lobby" tab.
 - a dropdown for "passage of time" . the options being: always dawn, always noon, always dusk, always midnight, realtime, faerie.
-- - "realtime" should show an additional option for "how quickly?" with a description of "how long in realtime does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
-- - "Faerie" shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
+	- "realtime" should show an additional option for "how quickly?" with a description of "how long in realtime does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
+	- "Faerie" shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
 - a button for "Edit Map" which takes you to the zone editor for the lobby
 
-Edit universe -> "Characters" tab
+## "Characters" tab
 - Group size, min 1 (single player only) max 6 (infrastructure / server max), default 6
 - Starting equipment, lets you select items
 - Starting money
 - Starting zone
 - Tabs:
-- - Races
-- - Classes
+	- Races
+	- Classes
 
-Money control: freetext but requires a format like "1pp 2gp 2sp 4cp"
+### "Races" tab
+based on the ruleset, show a list of races.
 
-Item selection: modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
+For PF1E that list is:
+- Dwarf
+- Elf
+- Gnome
+- Half Elf
+- Half Orc
+- Halfling
+- Human
+- Catfolk
+- Ratfolk
+- Drow
+- Goblin
+- Hobgoblin
 
-Zone selection: modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
-
-Edit universe -> "Characters" tab -> "Races" tab. based on the ruleset, show a list of races. For PF1E that list is: Dwarf, Elf, Gnome, Half Elf, Half Orc, Halfling, Human, Catfolk, Ratfolk, Drow, Goblin, Hobgoblin.
 You can edit each race:
 - Is playable? Checked by default. There must be at least 1 playable race in order to save changes
 - Additional starting equipment, lets you select items 
 - Additional starting money
 - Starting zone, lets you override
 
-Edit universe -> "Characters" tab -> "Classes" tab. based on the ruleset, show a list or classes. For PF1E that list is: Barbarian, Bard, Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Wizard, Alchemist, Cavalier, Gunslinger, Inquisitor, Magus, Oracle, Summoner, Witch
+### "Classes" tab
+based on the ruleset, show a list of classes.
+
+For PF1E that list is:
+- Barbarian
+- Bard
+- Cleric
+- Druid
+- Fighter
+- Monk
+- Paladin
+- Ranger
+- Rogue
+- Sorcerer
+- Wizard
+- Alchemist
+- Cavalier
+- Gunslinger
+- Inquisitor
+- Magus
+- Oracle
+- Summoner
+- Witch
+
 You can edit each class:
 - Is playable? Checked by default. There must be at least 1 playable class in order to save changes
 - Edit starting zone button. If clicked:
-- - All members of this class, regardless of race, start here. Zone selection default null, zone selection for other races is disabled.
-- - An entry for each playable race. Default is the race's start zone, can be overridden
+	- All members of this class, regardless of race, start here. Zone selection default null, zone selection for other races is disabled.
+	- An entry for each playable race. Default is the race's start zone, can be overridden
 - Add starting equipment, note it is in addition to racial starting equipment, lets you select items 
 - Add starting money, note it is in addition to racial starting money
 
-Edit universe -> "Tilesets" tab. Lets you add or edit tiles
+## "Tilesets" tab
+Lets you add or edit tiles
 - Tile name
 - Tile color (used if there are no graphics), accepts hex + has a color picker
 - Tile graphic
 - Vision cost - 0% to 100% (cannot see through)
 - Movement cost - 0% to 100% (cannot pass)
 - Has a preview option for day + night
+
 For new worlds, the default tiles are
 - Grass, color #0A1, 0% vision cost, 0% movement cost
 - Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
-Edit universe -> "Zones" tab.
+## "Zones" tab.
 - lists all top-level zones for a universe, excluding lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
 - clicking on a zone lets you edit it.
 
-Zone editor. Let's you edit details about the zone
+## Zone editor
+Let's you edit details about the zone
 - Name
 - Enabled. For new zones, if the universe stage is "in the beginning", default checked, otherwise default unchecked.
 - indoors / outdoors
@@ -170,18 +210,31 @@ Zone editor. Let's you edit details about the zone
 - checkbox for "loops north-south"
 - map editor
 
-Map editor. This is a component included in the zone editor. It shows you the same grid as game play. 
+## "Items" tab
+
+## "Connect to the Multiverse" tab. explain that this allows characters to move freely between universes with the same ruleset. you have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). listing a specific universe requires you to work with the creators of that universe (they must list you, too).
+
+
+# Controls
+
+## Money control
+Freetext but requires a format like "1pp 2gp 2sp 4cp"
+
+## Item selection
+modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
+
+## Zone selection
+modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
+
+## Map editor
+This is a component included in the zone editor. It shows you the same grid as game play. 
 - the center of map is x = 0, y = 0
 - each side of the map (top, right, bottom, left) has a button with an arrow pointing away from the editor. clicking it allows you to add the specified number of grid coordinates in that direction, expanding the map
 - there is a tool palette
-- - Draw Tool
+	- Draw Tool
 
-Draw tool
+### Draw tool
 - lets you select a tile, e.g. "Grass" or "Wood Floor". Also lets you select "Void" which is just lack
 - lets you select a size (1 for a single tile, up to 100 tiles)
 - brush shape - circle or square
-
-Edit universe -> "Items" tab
-
-Edit universe -> "Connect to the Multiverse" tab. explain that this allows characters to move freely between universes with the same ruleset. you have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). listing a specific universe requires you to work with the creators of that universe (they must list you, too).
 
