@@ -163,18 +163,18 @@ What shows up here depends on what ruleset is chosen.
 based on the ruleset, show a list of races.
 
 For PF1E that list is:
-- Dwarf
-- Elf
-- Gnome
-- Half Elf
-- Half Orc
-- Halfling
-- Human
-- Catfolk
-- Ratfolk
-- Drow
-- Goblin
-- Hobgoblin
+- `Catfolk`
+- `Drow`
+- `Dwarf`
+- `Elf`
+- `Goblin`
+- `Gnome`
+- `Half Elf`
+- `Half Orc`
+- `Halfling`
+- `Hobgoblin`
+- `Human`
+- `Ratfolk`
 
 You can edit each race:
 - Is available? Checked by default. There must be at least 1 available/playable race in order to save changes
@@ -198,25 +198,25 @@ You can edit each race:
 based on the ruleset, show a list of classes.
 
 For PF1E that list is:
-- Barbarian
-- Bard
-- Cleric
-- Druid
-- Fighter
-- Monk
-- Paladin
-- Ranger
-- Rogue
-- Sorcerer
-- Wizard
-- Alchemist
-- Cavalier
-- Gunslinger
-- Inquisitor
-- Magus
-- Oracle
-- Summoner
-- Witch
+- `Alchemist`
+- `Barbarian`
+- `Bard`
+- `Cavalier`
+- `Cleric`
+- `Druid`
+- `Fighter`
+- `Gunslinger`
+- `Inquisitor`
+- `Magus`
+- `Monk`
+- `Oracle`
+- `Paladin`
+- `Ranger`
+- `Rogue`
+- `Sorcerer`
+- `Summoner`
+- `Witch`
+- `Wizard`
 
 You can edit each class:
 - Is available? Checked by default. There must be at least 1 available/playable class in order to save changes
