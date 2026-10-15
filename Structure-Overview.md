@@ -109,13 +109,13 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- `always dusk`
 	- `always midnight`
 - Tabs:
-	- Ruleset
-	- Lobby
-	- Characters
-	- Tile Sets
-	- Zones
-	- Items
-	- Connect to the Multiverse
+	- [Ruleset](#tab-ruleset)
+	- [Lobby](#tab-lobby)
+	- [Characters](#tab-characters)
+	- [Tilesets](#tab-tileset)
+	- [Zones](#tab-zones)
+	- [Items](#tab-items)
+	- [Connect to the Multiverse](#tab-connect-to-the-multiverse)
 
 ## Tab: Ruleset
 What shows up here depends on what ruleset is chosen.
@@ -158,8 +158,8 @@ What shows up here depends on what ruleset is chosen.
 - Starting money
 - Starting zone
 - Tabs:
-	- Races
-	- Classes
+	- [Races](#tab-races)
+	- [Classes](#tab-classes)
 
 ### Tab: Races
 based on the ruleset, show a list of races.
