@@ -36,9 +36,11 @@ Everything is optional.
 - name
 - pronouns
 - location / time zone
+- link to socials (Discord, Facebook, Insta, TikTok)
 - "show my characters", checked by default. if unchecked, a "other players in your group will always be able to see a link to your profile, even if your character isn't shown on your profile".
-- list of all characters, grouped by universe. if "show my characters" is unchecked, show checkboxes next to individual characters.
-- clicking on a character will show a modal dialog with their character sheet and a "play character" button.
+- a list of your characters, grouped by universe
+	- if "show my characters" is unchecked, show checkbox next to individual characters for "visible".
+	- clicking on a character will show a modal dialog with their character sheet and a "play character" button.
 
 ## Profile view
 
