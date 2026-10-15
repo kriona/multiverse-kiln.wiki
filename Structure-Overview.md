@@ -71,8 +71,9 @@ You can give the group a name and an optional password.
 There's a "Invite" button that opens a modal dialog.
 - You can pick a user and send them an invite in a private message.
 - You can create a link with the following options:
-- single use or multi-use
-- valid for 1 day, 1 week, indefinite
+	- single use or multi-use
+	- valid for 1 day, 1 week, indefinite
+	- there will be a "Copy Link" button
 
 ## Messages
 You can send messages to other users (or yourself).
@@ -94,17 +95,17 @@ This lets you change anything about a universe. It will be a whole suite of tool
 - 1-sentence description
 - long description, written in markdown
 - dropdown for "Stage"
-	- in the beginning (aka still being created)
-	- open for beta testers
-	- let there be light (aka ready for people to join)
-	- end times (retired, nobody can play)
-	a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
-	a dropdown for "passage of time"
-	- flows normally (based on character actions)
-	- always dawn
-	- always noon
-	- always dusk
-	- always midnight
+	- `in the beginning` (aka still being created)
+	- `open for beta testers`
+	- `let there be light` (aka ready for people to join)
+	- `end times` (retired, nobody can play)
+- a dropdown for rule set - no default, the only option for now is Pathfinder 1E
+- a dropdown for "passage of time"
+	- `flows normally` (based on character actions)
+	- `always dawn`
+	- `always noon`
+	- `always dusk`
+	- `always midnight`
 - Tabs:
 	- Rule Set
 	- Lobby
@@ -117,7 +118,7 @@ This lets you change anything about a universe. It will be a whole suite of tool
 ## Tab: Rule Set
 What shows up here depends on what rule set is chosen.
 
-For PF1E:
+### PF1E
 - dropdown for "rolling for stats"
 	- 3d6
 	- 3d6 reroll 1s
@@ -129,9 +130,15 @@ For PF1E:
 - track ammo?
 
 ## Tab: Lobby
-- a dropdown for "passage of time" . the options being: always dawn, always noon, always dusk, always midnight, realtime, faerie.
-	- "realtime" should show an additional option for "how quickly?" with a description of "how long in realtime does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
-	- "Faerie" shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
+- a dropdown for "passage of time". the options being:
+	- `always dawn`
+	- `always noon`
+	- `always dusk`
+	- `always midnight`
+	- `real-time`
+		- `real-time` should show an additional option for "how quickly?" with a description of "how long in real-time does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
+	- `faerie`
+		- `faerie` shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
 - a button for "Edit Map" which takes you to the zone editor for the lobby
 
 ## Tab: Characters
@@ -234,9 +241,9 @@ modal dialog, lets you type to search, shows the top results, shows you a small 
 ## Zone editor
 Let's you edit details about the zone
 - Name
-- Enabled. For new zones, if the universe stage is "in the beginning", default checked, otherwise default unchecked.
+- Enabled. For new zones, if the universe stage is `in the beginning`, default checked, otherwise default unchecked.
 - indoors / outdoors
-- option for "default tile", which defaults to "grass" if outdoors and "wood floor" if indoors
+- default tile, which defaults to "grass" if outdoors and "wood floor" if indoors
 - checkbox for "loops east-west"
 - checkbox for "loops north-south"
 - map editor
