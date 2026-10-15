@@ -80,19 +80,19 @@ You can send messages to other users (or yourself).
 Needs security / privacy features.
 
 ## Create universe
-This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the Edit universe page.
+This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the Edit Universe page.
 - name
 - 1-sentence description
 Creating a universe
 - creates a default zone and sets it as the starting zone for all races
 
-# Edit universe
+# Edit Universe
 This lets you change anything about a universe. It will be a whole suite of tools unrelated to playing the game.
 - name
 - logo
 - banner image
 - 1-sentence description
-- long description
+- long description, written in markdown
 - dropdown for "Stage"
 	- in the beginning (aka still being created)
 	- open for beta testers
@@ -106,16 +106,16 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- always dusk
 	- always midnight
 - Tabs:
-	- Ruleset
+	- Rule Set
 	- Lobby
 	- Characters
-	- Tilesets
+	- Tile Sets
 	- Zones
 	- Items
 	- Connect to the Multiverse
 
-## "Ruleset" tab
-What shows up here depends on what ruleset is chosen.
+## Tab: Rule Set
+What shows up here depends on what rule set is chosen.
 
 For PF1E:
 - dropdown for "rolling for stats"
@@ -128,13 +128,13 @@ For PF1E:
 - does gold count towards weight?
 - track ammo?
 
-## "Lobby" tab.
+## Tab: Lobby
 - a dropdown for "passage of time" . the options being: always dawn, always noon, always dusk, always midnight, realtime, faerie.
 	- "realtime" should show an additional option for "how quickly?" with a description of "how long in realtime does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
 	- "Faerie" shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
 - a button for "Edit Map" which takes you to the zone editor for the lobby
 
-## "Characters" tab
+## Tab: Characters
 - Group size, min 1 (single player only) max 6 (infrastructure / server max), default 6
 - Starting equipment, lets you select items
 - Starting money
@@ -143,7 +143,7 @@ For PF1E:
 	- Races
 	- Classes
 
-### "Races" tab
+### Tab: Races
 based on the ruleset, show a list of races.
 
 For PF1E that list is:
@@ -166,7 +166,7 @@ You can edit each race:
 - Additional starting money
 - Starting zone, lets you override
 
-### "Classes" tab
+### Tab: Classes
 based on the ruleset, show a list of classes.
 
 For PF1E that list is:
@@ -198,7 +198,7 @@ You can edit each class:
 - Add starting equipment, note it is in addition to racial starting equipment, lets you select items 
 - Add starting money, note it is in addition to racial starting money
 
-## "Tilesets" tab
+## Tab: Tilesets
 Lets you add or edit tiles
 - Tile name
 - Tile color (used if there are no graphics), accepts hex + has a color picker
@@ -211,23 +211,13 @@ For new worlds, the default tiles are
 - Grass, color #0A1, 0% vision cost, 0% movement cost
 - Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
-## "Zones" tab.
+## Tab: Zones
 - lists all top-level zones for a universe, excluding lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
 - clicking on a zone lets you edit it.
 
-## Zone editor
-Let's you edit details about the zone
-- Name
-- Enabled. For new zones, if the universe stage is "in the beginning", default checked, otherwise default unchecked.
-- indoors / outdoors
-- option for "default tile", which defaults to "grass" if outdoors and "wood floor" if indoors
-- checkbox for "loops east-west"
-- checkbox for "loops north-south"
-- map editor
+## Tab: Items
 
-## "Items" tab
-
-## "Connect to the Multiverse" tab
+## Tab: Connect to the Multiverse
 Explain that this allows characters to move freely between universes with the same ruleset. You have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). Listing a specific universe requires you to work with the creators of that universe (they must list you, too).
 
 # Controls
@@ -240,6 +230,16 @@ modal dialog, lets you type to search, shows you the top results, with name + st
 
 ## Zone selection
 modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
+
+## Zone editor
+Let's you edit details about the zone
+- Name
+- Enabled. For new zones, if the universe stage is "in the beginning", default checked, otherwise default unchecked.
+- indoors / outdoors
+- option for "default tile", which defaults to "grass" if outdoors and "wood floor" if indoors
+- checkbox for "loops east-west"
+- checkbox for "loops north-south"
+- map editor
 
 ## Map editor
 This is a component included in the zone editor. It shows you the same grid as game play. 
