@@ -151,7 +151,7 @@ What shows up here depends on what ruleset is chosen.
 - a button for "Edit Map" which takes you to the zone editor for the lobby
 
 ## Tab: Characters
-- Group size, min 1 (single player only) max 6 (infrastructure / server max), default 6
+- Group size, minimum 1 (single player only) maximum 6 (infrastructure / server max), default server max
 - Starting equipment, lets you select items
 - Starting money
 - Starting zone
@@ -181,6 +181,18 @@ You can edit each race:
 - Additional starting equipment, lets you select items 
 - Additional starting money
 - Starting zone, lets you override
+- for PF1E:
+	- ability modifiers? lists abilities (`strength`, `dexterity`, `constitution`, `intelligence`, `wisdom`, `charisma`) and a number field for each (minimum -99, maximum 99)
+	- size
+		- `fine`
+		- `diminutive`
+		- `tiny`
+		- `small`
+		- `medium`
+		- `large`
+		- `huge`
+		- `gargantuan`
+		- `colossal`
 
 ### Tab: Classes
 based on the ruleset, show a list of classes.
