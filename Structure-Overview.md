@@ -221,12 +221,12 @@ For PF1E that list is:
 You can edit each class:
 - Is available? Checked by default. There must be at least 1 available/playable class in order to save changes
 - Edit starting zone button. If clicked:
-	- All members of this class, regardless of race, start here. Zone selection default null, zone selection for other races is disabled.
+	- Zone selection, default null. If a zone is selected, zone selection for other races is disabled. Show a message: all members of this class, regardless of race, start here.
 	- An entry for each playable race. Default is the race's start zone, can be overridden
-- Add starting equipment, note it is in addition to racial starting equipment, lets you select items 
-- Add starting money, note it is in addition to racial starting money
+- Add starting equipment, note it is in addition to starting + racial equipment, lets you select items 
+- Add starting money, note it is in addition to starting + racial money
 - for PF1E:
-	- primary ability score
+	- primary ability score (`strength`, `dexterity`, `constitution`, `intelligence`, `wisdom`, `charisma`)
 	- magic tradition
 		- `none`
 		- `arcane`
@@ -242,17 +242,18 @@ You can edit each class:
 Lets you add or edit tiles
 - Tile name
 - Tile color (used if there are no graphics), accepts hex + has a color picker
-- Tile graphic
+- Tile graphic (image)
 - Vision cost - 0% to 100% (cannot see through)
 - Movement cost - 0% to 100% (cannot pass)
-- Has a preview option for day + night
+- Has a preview section for day + night
 
 For new worlds, the default tiles are
 - Grass, color #0A1, 0% vision cost, 0% movement cost
 - Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
 ## Tab: Zones
-- lists all top-level zones for a universe, excluding the lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
+lists all top-level zones for a universe, excluding the lobby.
+- if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
 - clicking on a zone lets you edit it.
 
 ## Tab: Items
@@ -260,15 +261,15 @@ shows you a table of all items in the game, populated from the default for your 
 
 It needs a filter control that includes:
 - name search
+- "is available" toggle
 - "is custom" toggle
 - "is edited from default" toggle
 - toggles for each property
-	- for example, a toggle for "weapons", and then a toggle for "longswords"
+	- for example, a toggle for `weapons`, and then a toggle for `longswords`
 	- note that these toggles will be based on the ruleset
 - pagination (500 by default)
 
 the table contains:
-- a checkbox for "available?"
 - icon
 - name
 - summary (item type, properties, etc)
@@ -283,6 +284,9 @@ Freetext but requires a format like "1pp 2gp 2sp 4cp"
 
 ## Item selection
 modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
+
+## Item editor
+- a checkbox for "available?"
 
 ## Zone selection
 modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
