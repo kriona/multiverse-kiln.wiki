@@ -302,25 +302,30 @@ modal dialog, lets you type to search, shows you the top results, with name + st
 modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
 
 ## Editor: Zone
-Let's you edit details about the zone
+Lets you edit details about the zone
 - name
 - enabled?
 	- For new zones, if the universe stage is `in the beginning`, default checked, otherwise default unchecked.
-	- 
+	- if any parent zone is not enabled, show a message
 - indoors / outdoors
 - default tile, which defaults to "grass" if outdoors and "wood floor" if indoors
 - checkbox for "loops east-west"
 - checkbox for "loops north-south"
-- map editor
+- [map editor](#editor-map)
 
 ## Editor: Map
-This is a component included in the zone editor. It shows you the same grid as game play. 
+This is a component included in the [zone editor](#editor-zone). It shows you the same grid as gameplay.
 - the center of map is x = 0, y = 0
 - each side of the map (top, right, bottom, left) has a button with an arrow pointing away from the editor. clicking it allows you to add the specified number of grid coordinates in that direction, expanding the map
-- there is a tool palette
-	- Draw Tool
+- a button to edit size
+	- a 3x3 grid, 4 input fields (each in north, east, south, west), showing the number of tiles in that direction
+	- a readonly sentence shows the total dimensions (e.g., 1200 tall x 800 wide)
+	- shrinking the dimensions will show a warning if you delete any tiles that aren't the default tile
+- there is a [draw tool](#tool-draw)
+- undo / redo
+	- clicking and dragging counts all changes during that as 1 for the purpose of undo/redo
 
-### Draw tool
+### Tool: Draw
 - lets you select a tile, e.g. "Grass" or "Wood Floor". Also lets you select "Void" which is just lack
 - lets you select a size (1 for a single tile, up to 100 tiles)
 - brush shape - circle or square
