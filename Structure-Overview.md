@@ -2,7 +2,7 @@ This document describes the UI + game structure for the Multiverse Kiln.
 
 # Pages
 ## Home
-Lists all universes. In the beginning there will only be a few, but in the future there may be thousands, so we should be forward-thinking about the UI (even if advanced search filters don't exist yet). Each universe should show name, 1-sentence description, and ruleset. Has a button to create a universe. 
+Lists all universes. In the beginning there will only be a few, but in the future there may be thousands, so we should be forward-thinking about the UI (even if advanced search filters don't exist yet). Each universe should show name, 1-sentence description, and ruleset. Shows a button for [Create Universe](#create-universe). 
 
 Selecting a universe to join will show you a modal overview for the universe. The modal will list all details about the universe. There will be an [Enter Universe](#enter-universe) button.
 
@@ -40,7 +40,7 @@ Everything is optional.
 - "show my characters", checked by default. if unchecked, a "other players in your group will always be able to see a link to your profile, even if your character isn't shown on your profile".
 - a list of your characters, grouped by universe
 	- if "show my characters" is unchecked, show checkbox next to individual characters for "visible".
-	- clicking on a character will show a modal dialog with their character sheet and a "play character" button.
+	- clicking on a character will show a modal dialog with their character sheet and a [Enter Universe](#enter-universe) button.
 
 ## Profile view
 
@@ -52,7 +52,7 @@ If you have created a character, you will go to where your most recently played 
 ## Lobby
 The lobby runs the game engine. It will be a small area where many people (more than the standard 6 limit) can connect and chat.
 - Some rules will be similar to the game itself - the graphic tile set, you can move around the space, you can enter houses.
-- Some rules will be different - you cannot use items, time passes based on lobby settings and not game settings (it's realtime, not turn-based).
+- Some rules will be different - you cannot use items, time passes based on lobby settings and not game settings (it's not turn-based).
 - There will be a button for [Create Character](#create-character). You can create multiple characters.
 - There will be a chat. You chat as your character.
 - If you have not created a character, you will use a ghost icon and nobody can see you. You can walk around the space. Chat will be disabled. The [Create Character](#create-character) button should be more prominent.
@@ -64,6 +64,7 @@ The lobby runs the game engine. It will be a small area where many people (more 
 If a universe allows it, and you are in the universe's lobby, you may enter a portal room that lets you jump universes. Your art style is retained from your home universe. Your name will be "[Name] of [Universe]" and "of [Universe]" should be styled italic / slightly darker than the rest of the text it displays with.
 
 ## Create Character
+Based entirely on the universe's ruleset.
 
 ## Create Group
 This shows you a landing page for your new group. It explains that you are the "anchor being" for this universe, and that game is centered around you. If you leave, the group is disbanded and your progress is lost.
@@ -82,7 +83,7 @@ You can send messages to other users (or yourself).
 
 Needs security / privacy features.
 
-## Create universe
+## Create Eniverse
 This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the [Edit Universe](#edit-universe) page.
 - name
 - 1-sentence description
@@ -341,6 +342,9 @@ This is a component included in the [zone editor](#editor-zone). It shows you th
 - indoors / outdoors
 - color (used if there are no graphics), accepts hex + has a color picker
 - graphic (image)
+	- outdoors uses the Dual-Grid System
+	- indoors uses the 47-Tile Blob Set
+	- or maybe you specify which you're using?
 - Vision cost - 0% to 100% (cannot see through)
 - Movement cost - 0% to 100% (cannot pass)
 - Has a preview section for day + night
