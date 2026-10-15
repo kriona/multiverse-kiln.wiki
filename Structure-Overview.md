@@ -45,7 +45,7 @@ Everything is optional.
 ## Profile view
 
 ## Enter Universe
-If you have not created a character, you will go to the lobby.
+If you have not created a character, you will go to the [lobby](#lobby).
 
 If you have created a character, you will go to where your most recently played character is (either the lobby or the game itself)
 
@@ -53,19 +53,19 @@ If you have created a character, you will go to where your most recently played 
 The lobby runs the game engine. It will be a small area where many people (more than the standard 6 limit) can connect and chat.
 - Some rules will be similar to the game itself - the graphic tile set, you can move around the space, you can enter houses.
 - Some rules will be different - you cannot use items, time passes based on lobby settings and not game settings (it's realtime, not turn-based).
-- There will be a button for Create Character. You can create multiple characters.
+- There will be a button for [Create Character](#create-character). You can create multiple characters.
 - There will be a chat. You chat as your character.
-- If you have not created a character, you will use a ghost icon and nobody can see you. You can walk around the space. Chat will be disabled. The Create Character button should be more prominent.
+- If you have not created a character, you will use a ghost icon and nobody can see you. You can walk around the space. Chat will be disabled. The [Create Character](#create-character) button should be more prominent.
 - If you have created a character, chat will be enabled. You will move about the space as your character. You can switch characters at any time.
 - You may create up to 20 characters per universe.
-- If you have a character selected, a Create Group button will be enabled.
+- If you have a character selected, a [Create Group](#create-group) button will be enabled.
 
 ### Cross-universe play
 If a universe allows it, and you are in the universe's lobby, you may enter a portal room that lets you jump universes. Your art style is retained from your home universe. Your name will be "[Name] of [Universe]" and "of [Universe]" should be styled italic / slightly darker than the rest of the text it displays with.
 
-## Create character
+## Create Character
 
-## Create group
+## Create Group
 This shows you a landing page for your new group. It explains that you are the "anchor being" for this universe, and that game is centered around you. If you leave, the group is disbanded and your progress is lost.
 
 You can give the group a name and an optional password. 
@@ -83,7 +83,7 @@ You can send messages to other users (or yourself).
 Needs security / privacy features.
 
 ## Create universe
-This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the Edit Universe page.
+This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the [Edit Universe](#edit-universe) page.
 - name
 - 1-sentence description
 Creating a universe
@@ -289,19 +289,19 @@ Explain that this allows characters to move freely between universes with the sa
 
 # Controls
 
-## Money control
+## Field: Money
 Freetext but requires a format like "1pp 2gp 2sp 4cp"
 
-## Item selection
+## Selection: Item
 modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
 
-## Item editor
+## Editor: Item
 - a checkbox for "Enabled?"
 
-## Zone selection
+## Selection: Zone
 modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
 
-## Zone editor
+## Editor: Zone
 Let's you edit details about the zone
 - name
 - enabled?
@@ -313,7 +313,7 @@ Let's you edit details about the zone
 - checkbox for "loops north-south"
 - map editor
 
-## Map editor
+## Editor: Map
 This is a component included in the zone editor. It shows you the same grid as game play. 
 - the center of map is x = 0, y = 0
 - each side of the map (top, right, bottom, left) has a button with an arrow pointing away from the editor. clicking it allows you to add the specified number of grid coordinates in that direction, expanding the map
@@ -325,7 +325,7 @@ This is a component included in the zone editor. It shows you the same grid as g
 - lets you select a size (1 for a single tile, up to 100 tiles)
 - brush shape - circle or square
 
-## Tile editor
+## Editor: Tile
 - name
 - color (used if there are no graphics), accepts hex + has a color picker
 - graphic (image)
