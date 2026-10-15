@@ -154,9 +154,9 @@ What shows up here depends on what ruleset is chosen.
 
 ## Tab: Characters
 - Group size, minimum 1 (single player only) maximum 6 (infrastructure / server max), default server max
-- Starting equipment, lets you select items
-- Starting money
-- Starting zone
+- Starting equipment, lets you [select items](#selection-item)
+- Starting [money](#field-money)
+- Starting [zone](#selection-zone)
 - Tabs:
 	- [Races](#tab-races)
 	- [Classes](#tab-classes)
@@ -180,9 +180,9 @@ For PF1E that list is:
 
 You can edit each race:
 - Enabled? Checked by default. There must be at least 1 enabled race in order to save changes
-- Additional starting equipment, lets you select items 
-- Additional starting money
-- Starting zone, lets you override
+- Additional starting equipment, lets you [select items](#selection-items)
+- Additional starting [money](#field-money)
+- Starting [zone](#selection-zone), lets you override
 - for PF1E:
 	- ability modifiers? lists abilities (`strength`, `dexterity`, `constitution`, `intelligence`, `wisdom`, `charisma`) and a number field for each (minimum -99, maximum 99)
 	- size
@@ -222,11 +222,11 @@ For PF1E that list is:
 
 You can edit each class:
 - Enabled? Checked by default. There must be at least 1 enabled class in order to save changes
+- Add starting equipment, note it is in addition to starting + racial equipment, lets you [select items](#selection-items)
+- Add starting [money](#field-money), note it is in addition to starting + racial money
 - Edit starting zone button. If clicked:
-	- Zone selection, default null. If a zone is selected, zone selection for other races is disabled. Show a message: all members of this class, regardless of race, start here.
+	- [Zone selection](#selection-zone), default null. If a zone is selected, zone selection for other races is disabled. Show a message: all members of this class, regardless of race, start here.
 	- An entry for each playable race. Default is the race's start zone, can be overridden
-- Add starting equipment, note it is in addition to starting + racial equipment, lets you select items 
-- Add starting money, note it is in addition to starting + racial money
 - for PF1E:
 	- primary ability score (`strength`, `dexterity`, `constitution`, `intelligence`, `wisdom`, `charisma`)
 	- magic tradition
@@ -254,7 +254,7 @@ It needs a filter control that includes:
 
 the table contains:
 - icon (or color)
-- name
+- name, links to the [tile editor](#editor-tile)
 - movement cost
 
 For new worlds, the default tiles are
@@ -264,7 +264,7 @@ For new worlds, the default tiles are
 ## Tab: Zones
 lists all top-level zones for a universe, excluding the lobby.
 - if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
-- clicking on a zone lets you edit it.
+- clicking on a zone lets you [edit it](#editor-zone).
 
 ## Tab: Items
 shows you a table of all items in the game, populated from the default for your ruleset and any items you have created.
@@ -281,7 +281,7 @@ It needs a filter control that includes:
 
 the table contains:
 - icon
-- name
+- name, links to the [item editor](#editor-item)
 - summary (item type, properties, etc)
 
 ## Tab: Connect to the Multiverse
