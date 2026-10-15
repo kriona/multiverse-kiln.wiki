@@ -4,7 +4,7 @@ This document describes the UI + game structure for the Multiverse Kiln.
 ## Home
 Lists all universes. In the beginning there will only be a few, but in the future there may be thousands, so we should be forward-thinking about the UI (even if advanced search filters don't exist yet). Each universe should show name, 1-sentence description, and ruleset. Has a button to create a universe. 
 
-Selecting a universe to join will show you an modal overview for the universe. The modal will list all details about the universe. There will be a Enter button.
+Selecting a universe to join will show you a modal overview for the universe. The modal will list all details about the universe. There will be an Enter Universe button.
 
 ## About
 Free text. There will be many of these pages (like an FAQ or Help).
@@ -43,12 +43,14 @@ Everything is optional.
 ## Profile view
 
 ## Enter universe
-If you have not created a character, you will go to the lobby. If you have created a character, you will go to where your most recently played character is (either the lobby or the game itself)
+If you have not created a character, you will go to the lobby.
+
+If you have created a character, you will go to where your most recently played character is (either the lobby or the game itself)
 
 ## Lobby
-The lobby runs the game engine. It will be a small area where many people (more than the 6 limit - unlimited) can connect and chat.
+The lobby runs the game engine. It will be a small area where many people (more than the standard 6 limit) can connect and chat.
 - Some rules will be similar to the game itself - the graphic tile set, you can move around the space, you can enter houses.
-- Some rules will be different - you cannot use items, time passes based on lobby settings and is not turn-based.
+- Some rules will be different - you cannot use items, time passes based on lobby settings and not game settings (it's realtime, not turn-based).
 - There will be a button for Create Character. You can create multiple characters.
 - There will be a chat. You chat as your character.
 - If you have not created a character, you will use a ghost icon and nobody can see you. You can walk around the space. Chat will be disabled. The Create Character button should be more prominent.
@@ -62,7 +64,20 @@ If a universe allows it, and you are in the universe's lobby, you may enter a po
 ## Create character
 
 ## Create group
-This shows you a landing page for your new group. It explains that you are the "anchor being" for this universe,  You can give it a name and an optional password. 
+This shows you a landing page for your new group. It explains that you are the "anchor being" for this universe, and that game is centered around you. If you leave, the group is disbanded and your progress is lost.
+
+You can give the group a name and an optional password. 
+
+There's a "Invite" button that opens a modal dialog.
+- You can pick a user and send them an invite in a private message.
+- You can create a link with the following options:
+- single use or multi-use
+- valid for 1 day, 1 week, indefinite
+
+## Messages
+You can send messages to other users (or yourself).
+
+Needs security / privacy features.
 
 ## Create universe
 This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the Edit universe page.
