@@ -98,7 +98,7 @@ This lets you change anything about a universe. It will be a whole suite of tool
 - long description, written in markdown
 - dropdown for "Stage"
 	- `in the beginning` (aka still being created)
-	- `open for beta testers`
+	- `prologue` (open for beta testers)
 	- `let there be light` (aka ready for people to join)
 	- `end of time` (retired, nobody can play)
 - a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
