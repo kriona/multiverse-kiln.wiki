@@ -1,0 +1,187 @@
+This document describes the UI + game structure for the Multiverse Kiln.
+
+# Pages
+## Home
+Lists all universes. In the beginning there will only be a few, but in the future there may be thousands, so we should be forward-thinking about the UI (even if advanced search filters don't exist yet). Each universe should show name, 1-sentence description, and ruleset. Has a button to create a universe. 
+
+Selecting a universe to join will show you an modal overview for the universe. The modal will list all details about the universe. There will be a Enter button.
+
+## About
+Free text. There will be many of these pages (like an FAQ or Help).
+
+## Login
+You select a login provider like Google or Discord, or you can make a local account. Local logins are based on email, not username (but email can be changed).
+
+## Register local account
+Enter an email, it sends you a code, enter the code to create an account / set your password. Recommend the user use a password manager, link to a couple prominent ones. Emails you when you have a new account. Optional - set up 2FA now.
+
+## Forgot your password
+Enter an email, it sends you a code, enter the code to change your password. Emails you when the password is changed. 
+- For generating codes, check the MGHA plugin to see how it was done there.
+- Things to watch out for
+	- code is generated securely
+	- code is valid for ~15 minutes
+	- code character set is complex enough
+	- max # of guesses per code
+	- guesses are rate limited
+	- should the length of the code increase the more times you request a code?
+	- ReCAPTCHA to keep an account from getting locked?
+
+## Profile edit
+Everything is optional.
+- photo (200px square, shown as a circle)
+- email, with a change email button for local accounts. Enter an email, it sends you a code, enter the code to change your email. Email both addresses letting them know that the email has changed.
+- if a local account, a change password button. Emails you when the password is changed. 
+- Optional - set up 2FA 
+- name
+- pronouns
+- location / time zone
+- "show my characters", checked by default. if unchecked, a "other players in your group will always be able to see a link to your profile, even if your character isn't shown on your profile".
+- list of all characters, grouped by universe. if "show my characters" is unchecked, show checkboxes next to individual characters.
+- clicking on a character will show a modal dialog with their character sheet and a "play character" button.
+
+## Profile view
+
+## Enter universe
+If you have not created a character, you will go to the lobby. If you have created a character, you will go to where your most recently played character is (either the lobby or the game itself)
+
+## Lobby
+The lobby runs the game engine. It will be a small area where many people (more than the 6 limit - unlimited) can connect and chat.
+- Some rules will be similar to the game itself - the graphic tile set, you can move around the space, you can enter houses.
+- Some rules will be different - you cannot use items, time passes based on lobby settings and is not turn-based.
+- There will be a button for Create Character. You can create multiple characters.
+- There will be a chat. You chat as your character.
+- If you have not created a character, you will use a ghost icon and nobody can see you. You can walk around the space. Chat will be disabled. The Create Character button should be more prominent.
+- If you have created a character, chat will be enabled. You will move about the space as your character. You can switch characters at any time.
+- You may create up to 20 characters per universe.
+- If you have a character selected, a Create Group button will be enabled.
+
+### Cross-universe play
+If a universe allows it, and you are in the universe's lobby, you may enter a portal room that lets you jump universes. Your art style is retained from your home universe. Your name will be "[Name] of [Universe]" and "of [Universe]" should be styled italic / slightly darker than the rest of the text it displays with.
+
+## Create character
+
+## Create group
+This shows you a landing page for your new group. It explains that you are the "anchor being" for this universe,  You can give it a name and an optional password. 
+
+## Create universe
+This is a modal dialog on the home page that asks for some basic info before creating a universe. These fields will be identical to the ones on the Edit universe page.
+- name
+- 1-sentence description
+Creating a universe
+- creates a default zone and sets it as the starting zone for all races
+
+Edit universe. This lets you change anything about a universe. It will be a whole suite of tools unrelated to playing the game.
+- name
+- logo
+- banner image
+- 1-sentence description
+- long description
+- dropdown for "Stage"
+- - in the beginning (aka still being created)
+- - open for beta testers
+- - let there be light (aka ready for people to join)
+- - end times (retired, nobody can play)
+- a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
+- a dropdown for "passage of time"
+- - flows normally (based on character actions)
+- - always dawn
+- - always noon
+- - always dusk
+- - always midnight
+- Tabs:
+- - Ruleset
+- - Lobby
+- - Characters
+- - Tilesets
+- - Zones
+- - Items
+- - Connect to the Multiverse
+
+Edit universe -> "Ruleset" tab. What shows up here depends on what ruleset is chosen. For PF1E:
+- dropdown for "rolling for stats"
+- - 3d6
+- - 3d6 reroll 1s
+- - 4d6 drop lowest
+- - 4d6 reroll 1s drop lowest
+- - point buy
+- do characters get tired and require sleep?
+- does gold count towards weight?
+- track ammo?
+
+Edit universe -> "Lobby" tab. 
+- a dropdown for "passage of time" . the options being: always dawn, always noon, always dusk, always midnight, realtime, faerie.
+- - "realtime" should show an additional option for "how quickly?" with a description of "how long in realtime does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
+- - "Faerie" shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
+- a button for "Edit Map" which takes you to the zone editor for the lobby
+
+Edit universe -> "Characters" tab
+- Group size, min 1 (single player only) max 6 (infrastructure / server max), default 6
+- Starting equipment, lets you select items
+- Starting money
+- Starting zone
+- Tabs:
+- - Races
+- - Classes
+
+Money control: freetext but requires a format like "1pp 2gp 2sp 4cp"
+
+Item selection: modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
+
+Zone selection: modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
+
+Edit universe -> "Characters" tab -> "Races" tab. based on the ruleset, show a list of races. For PF1E that list is: Dwarf, Elf, Gnome, Half Elf, Half Orc, Halfling, Human, Catfolk, Ratfolk, Drow, Goblin, Hobgoblin.
+You can edit each race:
+- Is playable? Checked by default. There must be at least 1 playable race in order to save changes
+- Additional starting equipment, lets you select items 
+- Additional starting money
+- Starting zone, lets you override
+
+Edit universe -> "Characters" tab -> "Classes" tab. based on the ruleset, show a list or classes. For PF1E that list is: Barbarian, Bard, Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Wizard, Alchemist, Cavalier, Gunslinger, Inquisitor, Magus, Oracle, Summoner, Witch
+You can edit each class:
+- Is playable? Checked by default. There must be at least 1 playable class in order to save changes
+- Edit starting zone button. If clicked:
+- - All members of this class, regardless of race, start here. Zone selection default null, zone selection for other races is disabled.
+- - An entry for each playable race. Default is the race's start zone, can be overridden
+- Add starting equipment, note it is in addition to racial starting equipment, lets you select items 
+- Add starting money, note it is in addition to racial starting money
+
+Edit universe -> "Tilesets" tab. Lets you add or edit tiles
+- Tile name
+- Tile color (used if there are no graphics), accepts hex + has a color picker
+- Tile graphic
+- Vision cost - 0% to 100% (cannot see through)
+- Movement cost - 0% to 100% (cannot pass)
+- Has a preview option for day + night
+For new worlds, the default tiles are
+- Grass, color #0A1, 0% vision cost, 0% movement cost
+- Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
+
+Edit universe -> "Zones" tab.
+- lists all top-level zones for a universe, excluding lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
+- clicking on a zone lets you edit it.
+
+Zone editor. Let's you edit details about the zone
+- Name
+- Enabled. For new zones, if the universe stage is "in the beginning", default checked, otherwise default unchecked.
+- indoors / outdoors
+- option for "default tile", which defaults to "grass" if outdoors and "wood floor" if indoors
+- checkbox for "loops east-west"
+- checkbox for "loops north-south"
+- map editor
+
+Map editor. This is a component included in the zone editor. It shows you the same grid as game play. 
+- the center of map is x = 0, y = 0
+- each side of the map (top, right, bottom, left) has a button with an arrow pointing away from the editor. clicking it allows you to add the specified number of grid coordinates in that direction, expanding the map
+- there is a tool palette
+- - Draw Tool
+
+Draw tool
+- lets you select a tile, e.g. "Grass" or "Wood Floor". Also lets you select "Void" which is just lack
+- lets you select a size (1 for a single tile, up to 100 tiles)
+- brush shape - circle or square
+
+Edit universe -> "Items" tab
+
+Edit universe -> "Connect to the Multiverse" tab. explain that this allows characters to move freely between universes with the same ruleset. you have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). listing a specific universe requires you to work with the creators of that universe (they must list you, too).
+
