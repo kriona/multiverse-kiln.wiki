@@ -98,7 +98,7 @@ This lets you change anything about a universe. It will be a whole suite of tool
 	- `in the beginning` (aka still being created)
 	- `open for beta testers`
 	- `let there be light` (aka ready for people to join)
-	- `end times` (retired, nobody can play)
+	- `end of time` (retired, nobody can play)
 - a dropdown for ruleset - no default, the only option for now is Pathfinder 1E
 - a dropdown for "passage of time"
 	- `flows normally` (based on character actions)
@@ -136,9 +136,18 @@ What shows up here depends on what ruleset is chosen.
 	- `always dusk`
 	- `always midnight`
 	- `real-time`
-		- `real-time` should show an additional option for "how quickly?" with a description of "how long in real-time does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
+		- shows an additional option for "how quickly?" with a description of "how long in real-time does it take for 1 day in the lobby to pass?" minimum 1 hour, maximum 240 hours. Default 24. Current time of day is based on the Unix epoch
 	- `faerie`
-		- `faerie` shows an option for "where is morning?" with a dropdown for the 8 directions (NW N NE E SE S SW W) and "Center"
+		- shows an option for "where is morning?" with a dropdown for:
+			- `north`
+			- `northeast`
+			- `east`
+			- `southeast`
+			- `south`
+			- `southwest`
+			- `west`
+			- `northwest`
+			- `center`
 - a button for "Edit Map" which takes you to the zone editor for the lobby
 
 ## Tab: Characters
@@ -168,7 +177,7 @@ For PF1E that list is:
 - Hobgoblin
 
 You can edit each race:
-- Is playable? Checked by default. There must be at least 1 playable race in order to save changes
+- Is available? Checked by default. There must be at least 1 available/playable race in order to save changes
 - Additional starting equipment, lets you select items 
 - Additional starting money
 - Starting zone, lets you override
@@ -198,7 +207,7 @@ For PF1E that list is:
 - Witch
 
 You can edit each class:
-- Is playable? Checked by default. There must be at least 1 playable class in order to save changes
+- Is available? Checked by default. There must be at least 1 available/playable class in order to save changes
 - Edit starting zone button. If clicked:
 	- All members of this class, regardless of race, start here. Zone selection default null, zone selection for other races is disabled.
 	- An entry for each playable race. Default is the race's start zone, can be overridden
@@ -219,10 +228,26 @@ For new worlds, the default tiles are
 - Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
 ## Tab: Zones
-- lists all top-level zones for a universe, excluding lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
+- lists all top-level zones for a universe, excluding the lobby. if there is only one zone, show all child zones for that zone. keep showing child zones until there are no children or there are more than 1 children.
 - clicking on a zone lets you edit it.
 
 ## Tab: Items
+shows you a table of all items in the game, populated from the default for your ruleset and any items you have created.
+
+It needs a filter control that includes:
+- name search
+- "is custom" toggle
+- "is edited from default" toggle
+- toggles for each property
+	- for example, a toggle for "weapons", and then a toggle for "longswords"
+	- note that these toggles will be based on the ruleset
+- pagination (500 by default)
+
+the table contains:
+- a checkbox for "available?"
+- icon
+- name
+- summary (item type, properties, etc)
 
 ## Tab: Connect to the Multiverse
 Explain that this allows characters to move freely between universes with the same ruleset. You have an additional option for "any universe with this ruleset" or the ability to list specific universes (if other universes with this ruleset exist). Listing a specific universe requires you to work with the creators of that universe (they must list you, too).
