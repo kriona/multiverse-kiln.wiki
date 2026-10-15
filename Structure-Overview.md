@@ -4,7 +4,7 @@ This document describes the UI + game structure for the Multiverse Kiln.
 ## Home
 Lists all universes. In the beginning there will only be a few, but in the future there may be thousands, so we should be forward-thinking about the UI (even if advanced search filters don't exist yet). Each universe should show name, 1-sentence description, and ruleset. Has a button to create a universe. 
 
-Selecting a universe to join will show you a modal overview for the universe. The modal will list all details about the universe. There will be an Enter Universe button.
+Selecting a universe to join will show you a modal overview for the universe. The modal will list all details about the universe. There will be an [Enter Universe](#enter-universe) button.
 
 ## About
 Free text. There will be many of these pages (like an FAQ or Help).
@@ -44,7 +44,7 @@ Everything is optional.
 
 ## Profile view
 
-## Enter universe
+## Enter Universe
 If you have not created a character, you will go to the lobby.
 
 If you have created a character, you will go to where your most recently played character is (either the lobby or the game itself)
