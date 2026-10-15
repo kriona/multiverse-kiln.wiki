@@ -179,7 +179,7 @@ For PF1E that list is:
 - `Ratfolk`
 
 You can edit each race:
-- Is available? Checked by default. There must be at least 1 available/playable race in order to save changes
+- Enabled? Checked by default. There must be at least 1 enabled race in order to save changes
 - Additional starting equipment, lets you select items 
 - Additional starting money
 - Starting zone, lets you override
@@ -221,7 +221,7 @@ For PF1E that list is:
 - `Wizard`
 
 You can edit each class:
-- Is available? Checked by default. There must be at least 1 available/playable class in order to save changes
+- Enabled? Checked by default. There must be at least 1 enabled class in order to save changes
 - Edit starting zone button. If clicked:
 	- Zone selection, default null. If a zone is selected, zone selection for other races is disabled. Show a message: all members of this class, regardless of race, start here.
 	- An entry for each playable race. Default is the race's start zone, can be overridden
@@ -241,13 +241,21 @@ You can edit each class:
 		- `spontaneous`
 
 ## Tab: Tilesets
-Lets you add or edit tiles
-- Tile name
-- Tile color (used if there are no graphics), accepts hex + has a color picker
-- Tile graphic (image)
-- Vision cost - 0% to 100% (cannot see through)
-- Movement cost - 0% to 100% (cannot pass)
-- Has a preview section for day + night
+shows you a table of all tiles in the game, populated from the default for your ruleset and any tiles you have created.
+
+It needs a filter control that includes:
+- name search
+- "is custom" toggle
+- "is edited from default" toggle
+- toggles for each property
+	- for example, a toggle for `weapons`, and then a toggle for `longswords`
+	- note that these toggles will be based on the ruleset
+- pagination (500 by default)
+
+the table contains:
+- icon (or color)
+- name
+- movement cost
 
 For new worlds, the default tiles are
 - Grass, color #0A1, 0% vision cost, 0% movement cost
@@ -263,7 +271,7 @@ shows you a table of all items in the game, populated from the default for your 
 
 It needs a filter control that includes:
 - name search
-- "is available" toggle
+- "is enabled" toggle
 - "is custom" toggle
 - "is edited from default" toggle
 - toggles for each property
@@ -288,15 +296,17 @@ Freetext but requires a format like "1pp 2gp 2sp 4cp"
 modal dialog, lets you type to search, shows you the top results, with name + stats + picture.
 
 ## Item editor
-- a checkbox for "available?"
+- a checkbox for "Enabled?"
 
 ## Zone selection
 modal dialog, lets you type to search, shows the top results, shows you a small preview image of the zone
 
 ## Zone editor
 Let's you edit details about the zone
-- Name
-- Enabled. For new zones, if the universe stage is `in the beginning`, default checked, otherwise default unchecked.
+- name
+- enabled?
+	- For new zones, if the universe stage is `in the beginning`, default checked, otherwise default unchecked.
+	- 
 - indoors / outdoors
 - default tile, which defaults to "grass" if outdoors and "wood floor" if indoors
 - checkbox for "loops east-west"
@@ -314,4 +324,12 @@ This is a component included in the zone editor. It shows you the same grid as g
 - lets you select a tile, e.g. "Grass" or "Wood Floor". Also lets you select "Void" which is just lack
 - lets you select a size (1 for a single tile, up to 100 tiles)
 - brush shape - circle or square
+
+## Tile editor
+- name
+- color (used if there are no graphics), accepts hex + has a color picker
+- graphic (image)
+- Vision cost - 0% to 100% (cannot see through)
+- Movement cost - 0% to 100% (cannot pass)
+- Has a preview section for day + night
 
