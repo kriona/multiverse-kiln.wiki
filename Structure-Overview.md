@@ -254,9 +254,15 @@ the table contains:
 - name, links to the [tile editor](#editor-tile)
 - movement cost
 
-For new worlds, the default tiles are
-- Grass, color #0A1, 0% vision cost, 0% movement cost
-- Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
+For PF1E, the default tiles are
+- outdoors
+	- Grass, color #7AFF3D, 0% vision cost, 0% movement cost
+	- Forest, color #0A1, 50% vision cost, 50% movement cost
+	- Desert, color #E5E500, 0% vision cost, 50% movement cost
+	- Mountains, color #777, 100% vision cost, 100% movement cost
+	- Water, color #3D97FF, 0% vision cost, 0% movement cost
+- indoors
+	- Wood Floor, color #7A3202, 0% vision cost, 0% movement cost 
 
 ## Tab: Zones
 lists all top-level zones for a universe, excluding the lobby.
@@ -329,6 +335,7 @@ This is a component included in the [zone editor](#editor-zone). It shows you th
 
 ## Editor: Tile
 - name
+- indoors / outdoors
 - color (used if there are no graphics), accepts hex + has a color picker
 - graphic (image)
 - Vision cost - 0% to 100% (cannot see through)
